@@ -2,18 +2,18 @@ import exifr from 'https://cdn.jsdelivr.net/npm/exifr@7.1.3/dist/full.esm.mjs';
 
 // photo filenames — add new photos here
 const PHOTOS = [
-  'IMG_0520.avif','IMG_3462.avif','IMG_3323.avif','IMG_0470.avif','IMG_3270.avif',
-  'IMG_3252.avif','IMG_0277.avif','IMG_0275.avif','IMG_0270.avif','IMG_2349.avif',
-  'IMG_0170.avif','IMG_0084.avif','IMG_0083.avif','IMG_7229.avif','IMG_7228.avif',
-  'IMG_7224.avif','IMG_7223.avif','IMG_7202.avif','IMG_7201.avif','IMG_7152.avif',
-  'IMG_7151.avif','IMG_7150.avif','IMG_7149.avif','IMG_7147.avif','IMG_7146.avif',
-  'IMG_6945.avif','IMG_6879.avif','IMG_6856.avif','IMG_1783.avif','IMG_1779.avif',
-  'IMG_6622.avif','IMG_6323.avif','IMG_6322.avif','IMG_6168.avif','IMG_6076.avif',
-  'IMG_8348.avif','IMG_6052.avif','IMG_5952.avif','IMG_5950.avif','IMG_5825.avif',
-  'IMG_5749.avif','IMG_5743.avif','IMG_5741.avif','IMG_5737.avif','IMG_5710.avif',
-  'IMG_5701.avif','IMG_5392.avif','IMG_5074.avif','IMG_4724.avif','IMG_4124.avif',
-  'IMG_4009.avif','IMG_3860.avif','IMG_3101.avif','IMG_1982.avif','IMG_1258.avif',
-  'IMG_3101.avif','IMG_1258.avif','IMG_0170.avif'
+  'IMG_0671.avif','IMG_0670.avif','IMG_0520.avif','IMG_3462.avif','IMG_3323.avif',
+  'IMG_0470.avif','IMG_3270.avif','IMG_3252.avif','IMG_0277.avif','IMG_0275.avif',
+  'IMG_0270.avif','IMG_2349.avif','IMG_0170.avif','IMG_0084.avif','IMG_0083.avif',
+  'IMG_7229.avif','IMG_7228.avif','IMG_7224.avif','IMG_7223.avif','IMG_7202.avif',
+  'IMG_7201.avif','IMG_7152.avif','IMG_7151.avif','IMG_7150.avif','IMG_7149.avif',
+  'IMG_7147.avif','IMG_7146.avif','IMG_6945.avif','IMG_6879.avif','IMG_6856.avif',
+  'IMG_1783.avif','IMG_1779.avif','IMG_6622.avif','IMG_6323.avif','IMG_6322.avif',
+  'IMG_6168.avif','IMG_6076.avif','IMG_8348.avif','IMG_6052.avif','IMG_5952.avif',
+  'IMG_5950.avif','IMG_5825.avif','IMG_5749.avif','IMG_5743.avif','IMG_5741.avif',
+  'IMG_5737.avif','IMG_5710.avif','IMG_5701.avif','IMG_5392.avif','IMG_5074.avif',
+  'IMG_4724.avif','IMG_4124.avif','IMG_4009.avif','IMG_3860.avif','IMG_3101.avif',
+  'IMG_1982.avif','IMG_1258.avif','IMG_3101.avif','IMG_1258.avif','IMG_0170.avif'
 ];
 
 const R = Math.PI / 180;
